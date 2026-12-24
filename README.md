@@ -15,6 +15,23 @@ in both its language style **and** its cloud-native methodology at once: the lan
 source governs how the code is written, this source governs how the service is
 structured, configured, built and run.
 
+## Before you rely on this
+
+**This source is deliberately not ratified.** It is a transcription of a published
+standard, not expert advice. Nobody here has judged whether a clause is right for your work.
+
+You can borrow it as it stands while you explore. Before you rely on it in production,
+make your own copy, have someone qualified check and ratify the items you use, and point
+your project at a tag of that copy. `tl check --deep-strict` (throughline 6.4.0 or later)
+names the items that still need ratifying.
+[Adopting a published source](https://github.com/rhodium-org/throughline/blob/main/ADOPTING_SOURCES.md)
+gives the steps.
+
+- **Checking a rule:** find its factor (`attrs.source_ref`) in [Twelve-Factor
+  App](https://12factor.net/).
+- **Sharing your copy:** the rule text is under CC BY-SA 3.0. If you share a changed
+  version, it must be under the same licence. See [NOTICE](NOTICE).
+
 ## Status
 
 <!-- tl:count type == 'user_requirement' -->
